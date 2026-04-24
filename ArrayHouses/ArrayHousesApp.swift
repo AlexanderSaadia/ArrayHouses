@@ -11,7 +11,6 @@ import SwiftUI
 struct ArrayHousesApp: App {
     var body: some Scene {
         WindowGroup {
-            ContentView()
         }
     }
 }

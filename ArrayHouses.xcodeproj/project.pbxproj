@@ -6,17 +6,22 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		7365519E2F9BF4AF00869F7B /* ArrayHousesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7365519A2F9BF4AF00869F7B /* ArrayHousesApp.swift */; };
+		736551A02F9BF4AF00869F7B /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7365519B2F9BF4AF00869F7B /* Assets.xcassets */; };
+		736551A42F9BF4E100869F7B /* House.swift in Sources */ = {isa = PBXBuildFile; fileRef = 736551A32F9BF4E100869F7B /* House.swift */; };
+		736551A62F9BF59000869F7B /* HouseListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 736551A52F9BF59000869F7B /* HouseListView.swift */; };
+		736551A82F9BF67300869F7B /* HouseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 736551A72F9BF67300869F7B /* HouseView.swift */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		7365518C2F9BF49B00869F7B /* ArrayHouses.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ArrayHouses.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7365519A2F9BF4AF00869F7B /* ArrayHousesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ArrayHousesApp.swift; sourceTree = "<group>"; };
+		7365519B2F9BF4AF00869F7B /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		736551A32F9BF4E100869F7B /* House.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = House.swift; sourceTree = "<group>"; };
+		736551A52F9BF59000869F7B /* HouseListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HouseListView.swift; sourceTree = "<group>"; };
+		736551A72F9BF67300869F7B /* HouseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HouseView.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
-
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		7365518E2F9BF49B00869F7B /* ArrayHouses */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = ArrayHouses;
-			sourceTree = "<group>";
-		};
-/* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
 		736551892F9BF49B00869F7B /* Frameworks */ = {
@@ -32,7 +37,7 @@
 		736551832F9BF49B00869F7B = {
 			isa = PBXGroup;
 			children = (
-				7365518E2F9BF49B00869F7B /* ArrayHouses */,
+				7365519D2F9BF4AF00869F7B /* ArrayHouses */,
 				7365518D2F9BF49B00869F7B /* Products */,
 			);
 			sourceTree = "<group>";
@@ -43,6 +48,34 @@
 				7365518C2F9BF49B00869F7B /* ArrayHouses.app */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		7365519D2F9BF4AF00869F7B /* ArrayHouses */ = {
+			isa = PBXGroup;
+			children = (
+				7365519A2F9BF4AF00869F7B /* ArrayHousesApp.swift */,
+				736551A22F9BF4C400869F7B /* Model */,
+				736551A12F9BF4B100869F7B /* Views */,
+				7365519B2F9BF4AF00869F7B /* Assets.xcassets */,
+			);
+			path = ArrayHouses;
+			sourceTree = "<group>";
+		};
+		736551A12F9BF4B100869F7B /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				736551A52F9BF59000869F7B /* HouseListView.swift */,
+				736551A72F9BF67300869F7B /* HouseView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		736551A22F9BF4C400869F7B /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				736551A32F9BF4E100869F7B /* House.swift */,
+			);
+			path = Model;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -59,9 +92,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				7365518E2F9BF49B00869F7B /* ArrayHouses */,
 			);
 			name = ArrayHouses;
 			packageProductDependencies = (
@@ -109,6 +139,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				736551A02F9BF4AF00869F7B /* Assets.xcassets in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -119,6 +150,10 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				736551A82F9BF67300869F7B /* HouseView.swift in Sources */,
+				7365519E2F9BF4AF00869F7B /* ArrayHousesApp.swift in Sources */,
+				736551A62F9BF59000869F7B /* HouseListView.swift in Sources */,
+				736551A42F9BF4E100869F7B /* House.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
